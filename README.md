@@ -1,11 +1,27 @@
-# Cursor Trail for Blish HUD
+# 🖱️ Cursor Trail for Blish HUD
+
+Never lose your cursor again. **Cursor Trail** is a [Blish HUD](https://blishhud.com) module that draws a configurable particle trail behind your mouse cursor and shows a visual alert when you shake the mouse, so you can always find it on screen.
+
+## ✨ Features
+
+- **🎨 7 trail designs:** Comet, Laser, Fairy dust, Stars, Bubbles, Fire and Double helix.
+- **🌈 Colour:** automatic (depends on the design), Cyan, Blue, Green, Gold, Orange, Red, Pink, Purple, White or Rainbow.
+- **⚙️ Adjustable thickness, length and opacity.**
+- **⭐ Cursor ornament:** None, Glow, Ring or Star.
+- **🔍 Cursor finder:** shake the mouse to trigger a visual alert. Choose its design (Vortex, Burst, Arrows, Giant star or Orbit), size and duration, and test it from the settings window.
+- **👁️ Visibility options:** show only in combat, show while turning the camera, hide while the map is open.
+- **🌍 4 languages:** English, Spanish, German and French. Changing the language translates the whole settings window instantly.
+- **💾 Persistent settings:** every option is saved and restored in each session.
+
+## 📥 Installation
+
+### From Blish HUD
+
+Open the module list in Blish HUD, find **Cursor Trail** and enable it.
+
+### Manual installation
 
 1. Close Blish HUD.
-2. Copy `CursorTrail.bhm` to `Documents\Guild Wars 2\addons\blishhud\modules`.
-3. Open Blish HUD, enable "Cursor Trail" and set it up from its icon at the top left.
-
-To build from source: install the .NET SDK (8 or later) and run `powershell -ExecutionPolicy Bypass -File .\build.ps1`
-
-## 2.8.0
-- The menu is now a standard Blish HUD window that stays open: changing the language retranslates every label and list instantly. Click the icon again (or the window's X) to hide it.
-- All options (on/off, language, design, colour, thickness, length, opacity, ornament, alert settings, combat/camera/map toggles) are stored in Blish HUD's settings and restored on every session.
+2. Download `CursorTrail.bhm` from the Releases page.
+3. Copy it to `Documents\Guild Wars 2\addons\blishhud\modules`.
+4. Open Blish HUD and enable **Cursor Trail**.
